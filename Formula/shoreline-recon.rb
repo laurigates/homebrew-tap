@@ -1,14 +1,14 @@
 class ShorelineRecon < Formula
   desc "Water-aware photogrammetry and Gaussian splatting for shoreline structures"
-  homepage "https://github.com/laurigates/shore-recon"
-  version "0.7.0"
+  homepage "https://github.com/laurigates/shoreline-recon"
+  version "0.7.3"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/laurigates/shore-recon/archive/refs/tags/v0.7.1.tar.gz"
-    sha256 "4da24e051623a8d1ad26f3dfe2e72f67a6291a6732dcf185ace2acab67be75ad"
+    url "https://github.com/laurigates/shoreline-recon/releases/download/v0.7.3/shoreline-recon-aarch64-apple-darwin.tar.xz"
+    sha256 "020adb76dcc9d9027968bd35f2d1b56ae83f3617d039ef1e899b7b37cc256ccf"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/laurigates/shore-recon/releases/download/v0.7.0/shoreline-recon-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "3eaa18cf2c862fa3d4293aa45058273dd86e1511f48b4d1bf1478ea25dacbc1b"
+    url "https://github.com/laurigates/shoreline-recon/releases/download/v0.7.3/shoreline-recon-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "05142691ba2567214cfac0df9cbec5cf473ff4520a5095f3f56d347ccee59637"
   end
   license "MIT"
   depends_on "colmap"
