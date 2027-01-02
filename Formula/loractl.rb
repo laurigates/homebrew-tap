@@ -1,14 +1,14 @@
 class Loractl < Formula
   desc "loractl — a terminal-native LoRA trainer CLI (CLI-first; a GUI can be layered on the same core later)."
   homepage "https://github.com/laurigates/loractl"
-  version "2.3.0"
+  version "2.4.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/laurigates/loractl/releases/download/v2.3.0/loractl-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "b151db49f0cb81acaaaa09cf996b528f427ab2739bfb214628b2d04bb55eb469"
+    url "https://github.com/laurigates/loractl/releases/download/v2.4.0/loractl-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "0b2de8ee4b337eb0c2274a2e816fb80eccf68a2f82f82eb40be0ba03083d6197"
   end
   if OS.linux? && Hardware::CPU.intel?
-    url "https://github.com/laurigates/loractl/releases/download/v2.3.0/loractl-cli-x86_64-unknown-linux-gnu.tar.xz"
-    sha256 "5e3cbb4528100a72c94415adbf861e26f8597be204b92ad5c4e8da2fe1b35d8b"
+    url "https://github.com/laurigates/loractl/releases/download/v2.4.0/loractl-cli-x86_64-unknown-linux-gnu.tar.xz"
+    sha256 "140268c7232a1a6162a3441fa0098822d1a551363ccbbc1bf0b822b879dcaa03"
   end
   license "MIT"
 
